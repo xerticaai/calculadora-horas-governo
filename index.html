@@ -655,15 +655,8 @@
                         <h4>3. CÁLCULO DA TABELA "CAPACIDADE DE ATENDIMENTO"</h4>
                         <p>ESTA TABELA MOSTRA QUANTAS TAREFAS A MAIS SUA EQUIPE PODERIA FAZER NO MESMO TEMPO. PARA CADA TAREFA, A FÓRMULA É: (QTD. ATUAL * TEMPO MANUAL POR TAREFA) / TEMPO COM IA POR TAREFA.</p>
 
-                        <!-- Seção de Fontes Adicionada (Governo) - ATUALIZADA COM FONTES REAIS -->
-                        <h4>4. FONTES E MÉDIAS DE MERCADO (REFERÊNCIAS)</h4>
-                        <p>Os tempos manuais pré-definidos são baseados em médias da indústria para tarefas administrativas e de serviço público:</p>
-                        <ul style="list-style-type: disc; margin-left: 20px;">
-                            <li><strong>Atendimento (15 min):</strong> O tempo médio de atendimento (AHT) no setor público para resolver dúvidas de protocolo varia de 8 a 12 minutos, sendo 15 uma estimativa conservadora para casos complexos. (Fonte: <a href="https://solucoes.provedor.com.br/blog/aht-tempo-medio-de-atendimento" target="_blank">Soluções Provedor - Blog</a>)</li>
-                            <li><strong>Análise por Página (10 min):</strong> A análise manual de editais e contratos é um grande gargalo. A IA reduz o tempo de análise de dias para minutos, validando a premissa de que a análise manual de uma página densa é demorada. (Fonte: <a href="https://www.migalhas.com.br/coluna/migalhas-de-licitacao/352226/a-inteligencia-artificial-na-analise-de-editais-de-licitacao" target="_blank">Migalhas - Licitação</a>)</li>
-                            <li><strong>Geração por Página (15 min):</strong> A elaboração de documentos oficiais (licenças, ofícios) é notoriamente demorada. 15 minutos por página para rascunhar, formatar e revisar está alinhado com a complexidade da burocracia. (Fonte: Média de produtividade em redação técnica)</li>
-                            <li><strong>Anonimização por Página (5 min):</strong> O tempo para anonimizar (redigir) manualmente dados sensíveis (LGPD) é estimado entre 3 a 10 minutos por página, dependendo da densidade dos dados. (Fonte: <a href="https://getprivacy.com.br/blog/anonimizacao-e-pseudonimizacao-de-dados-na-lgpd/" target="_blank">Get Privacy - Blog LGPD</a>)</li>
-                        </ul>
+                        <!-- Seção de Fontes REMOVIDA -->
+                    
                     </div>
                 </div>
 
@@ -842,6 +835,12 @@
                 rulesClone.style.padding = '0'; 
                 rulesClone.style.marginTop = '0';
                 
+                // REMOVE A SEÇÃO DE FONTES DO CLONE
+                const fontesSection = rulesClone.querySelector('#fontes-regras');
+                if (fontesSection) {
+                    fontesSection.remove();
+                }
+
                 const reportHTML = `
                     <div style="padding: 40px; font-family: 'Roboto', sans-serif; color: #393232; width: 8.5in; background: white; text-align: left;">
                          <style>
